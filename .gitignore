@@ -1,0 +1,43 @@
+# Flutter related files
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+
+# iOS specific files
+ios/Pods/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# Android specific files
+android/.gradle/
+android/app/build/
+
+# Web related files
+web/compiled/
+
+# MacOS specific files
+macos/Flutter/ephemeral/
+
+# Linux specific files
+linux/flutter/ephemeral/
+
+# Windows specific files
+windows/flutter/ephemeral/
+
+# Ignore generated plugin registrant
+.generated_plugin_registrant.dart
+
+# Miscellaneous
+*.log
+*.lock
+*.tmp
+
+# VSCode settings
+.vscode/
+
+# Firebase configuration with project keys (regenerate with `flutterfire configure`)
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+macos/Runner/GoogleService-Info.plist
